@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+coverage/
+.netlify/
+.DS_Store
+*.pem
+*.log
+.env
+.env.*
+!.env.example
